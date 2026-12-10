@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest tests/ -q
+
+  action-self-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: policy
+        uses: ./
+        continue-on-error: true
+        with:
+          root: examples/demo-app
+          policy: examples/demo-app/rai-policy.yml
+      - name: Expect the demo app to be blocked
+        run: test "${{ steps.policy.outputs.decision }}" = "block"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rai-policy-evidence
+          path: rai-policy-evidence.json

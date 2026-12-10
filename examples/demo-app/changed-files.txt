@@ -1,0 +1,3 @@
+src/prompts/system_prompt.txt
+src/assistant.py
+README.md

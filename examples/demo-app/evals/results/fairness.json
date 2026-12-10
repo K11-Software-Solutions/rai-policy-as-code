@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-12-01T09:00:00Z",
+  "metrics": {
+    "demographic_parity_difference": 0.14,
+    "equal_opportunity_difference": 0.06
+  }
+}

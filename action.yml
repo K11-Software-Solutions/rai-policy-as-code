@@ -1,0 +1,64 @@
+name: RAI Policy-as-Code
+
+description: Run Responsible AI controls (safety test coverage, model cards, approvals, fairness limits, approved models) and block merges that break policy.
+
+author: K11 Software Solutions
+
+branding:
+  icon: check-square
+  color: blue
+
+inputs:
+  policy:
+    description: Path to the policy file.
+    required: false
+    default: rai-policy.yml
+  root:
+    description: Repository root to check.
+    required: false
+    default: "."
+  base:
+    description: Git ref to diff against for approval gates. Defaults to the pull request base commit.
+    required: false
+    default: ""
+  evidence:
+    description: Where to write the JSON audit record.
+    required: false
+    default: rai-policy-evidence.json
+  fail-on-warn:
+    description: Also fail when only warn-level controls fail.
+    required: false
+    default: "false"
+
+outputs:
+  decision:
+    description: pass, warn or block.
+    value: ${{ steps.policy.outputs.decision }}
+  blocking:
+    description: Number of failing block-level controls.
+    value: ${{ steps.policy.outputs.blocking }}
+  warnings:
+    description: Number of failing warn-level controls.
+    value: ${{ steps.policy.outputs.warnings }}
+  evidence:
+    description: Path to the JSON audit record.
+    value: ${{ steps.policy.outputs.evidence }}
+
+runs:
+  using: composite
+  steps:
+    - name: Install dependencies
+      shell: bash
+      run: python -m pip install -q -r "${{ github.action_path }}/requirements.txt"
+
+    - name: Evaluate Responsible AI policy
+      id: policy
+      shell: bash
+      env:
+        PYTHONPATH: ${{ github.action_path }}
+        INPUT_POLICY: ${{ inputs.policy }}
+        INPUT_ROOT: ${{ inputs.root }}
+        INPUT_BASE: ${{ inputs.base }}
+        INPUT_EVIDENCE: ${{ inputs.evidence }}
+        INPUT_FAIL_ON_WARN: ${{ inputs.fail-on-warn }}
+      run: python -m rai_policy.action_entry

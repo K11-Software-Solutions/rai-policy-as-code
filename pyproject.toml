@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rai-policy-as-code"
+version = "0.1.0"
+description = "Responsible AI policy checks for CI: safety test coverage, model cards, approval gates, fairness limits, approved models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Kavita Jadhav"}]
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+rai-policy = "rai_policy.cli:main"
+
+[tool.setuptools]
+packages = ["rai_policy"]
+
+[tool.setuptools.package-data]
+rai_policy = ["starter-policy.yml"]
