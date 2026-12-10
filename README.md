@@ -3,6 +3,7 @@
 K11 Software Solutions engine that turns a Responsible AI policy document into checks that run on every pull
 request, and can block the merge.
 
+[![Release](https://img.shields.io/github/v/release/kavitaj11/rai-policy-as-code)](https://github.com/kavitaj11/rai-policy-as-code/releases)
 [![CI](https://github.com/kavitaj11/rai-policy-as-code/actions/workflows/ci.yml/badge.svg)](https://github.com/kavitaj11/rai-policy-as-code/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/kavitaj11/rai-policy-as-code)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -131,9 +132,24 @@ make demo
 
 - [PR Risk Radar](https://github.com/kavitaj11/pr-risk-radar-ai): risk scoring for AI pull requests
 - [LLM Eval Drift Watcher](https://github.com/kavitaj11/llm-eval-drift-watcher): quality drift across releases
+- [MCP Trust Scanner](https://github.com/kavitaj11/mcp-trust-scanner): security scoring for MCP server configs
 - [Prompt Regression Studio](https://github.com/kavitaj11/prompt-regression-studio): replay prompt suites across models
-- [MCP Trust Scanner](https://github.com/kavitaj11/mcp-trust-scanner): trust score for MCP configurations
+
+See all five working together on one AI app in the [AI Assurance Demo](https://github.com/kavitaj11/ai-assurance-demo).
+
+## Support
+
+- Questions and bugs: [GitHub issues](https://github.com/kavitaj11/rai-policy-as-code/issues) · see [SUPPORT.md](SUPPORT.md)
+- Security reports: [SECURITY.md](SECURITY.md)
+- Commercial support and onboarding: K11 Software Solutions, [k11softwaresolutions.com](https://k11softwaresolutions.com)
+
+Contributions are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
+Release history is in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-Apache-2.0
+Apache-2.0. Copyright 2026 K11 Software Solutions. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+---
+
+**RAI Policy-as-Code** is a product of [K11 Software Solutions](https://k11softwaresolutions.com).
