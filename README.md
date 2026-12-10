@@ -115,6 +115,10 @@ injection ...")`), or a `category:` / `tags:` field in an eval YAML (promptfoo, 
 **Evidence record.** `--evidence` (and the Action) writes `k11.rai-policy.evidence/v1` JSON with the commit,
 policy, decision, and each control's result, findings and evidence. Keep these as build artifacts for audits.
 
+## Documentation
+
+The full [user manual](artifacts/doc/USER_MANUAL.md) covers every command, setting and rule, with recipes and troubleshooting.
+
 ## Development
 
 ```bash
