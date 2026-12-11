@@ -22,7 +22,7 @@ jobs:
       - name: Test
         run: |
           pip install -e . pytest
-          python -m pytest -q
+          python -m pytest tests -q
       - name: Release notes from CHANGELOG.md
         run: |
           version="${GITHUB_REF_NAME#v}"
