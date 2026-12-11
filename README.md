@@ -3,9 +3,9 @@
 K11 Software Solutions engine that turns a Responsible AI policy document into checks that run on every pull
 request, and can block the merge.
 
-[![Release](https://img.shields.io/github/v/release/kavitaj11/rai-policy-as-code)](https://github.com/kavitaj11/rai-policy-as-code/releases)
-[![CI](https://github.com/kavitaj11/rai-policy-as-code/actions/workflows/ci.yml/badge.svg)](https://github.com/kavitaj11/rai-policy-as-code/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/kavitaj11/rai-policy-as-code)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/K11-Software-Solutions/rai-policy-as-code)](https://github.com/K11-Software-Solutions/rai-policy-as-code/releases)
+[![CI](https://github.com/K11-Software-Solutions/rai-policy-as-code/actions/workflows/ci.yml/badge.svg)](https://github.com/K11-Software-Solutions/rai-policy-as-code/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/K11-Software-Solutions/rai-policy-as-code)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
 ## The problem
@@ -51,7 +51,7 @@ followed by a fix list:
 ## Quickstart (30 minutes to your first enforced policy)
 
 ```bash
-pip install git+https://github.com/kavitaj11/rai-policy-as-code
+pip install git+https://github.com/K11-Software-Solutions/rai-policy-as-code
 rai-policy init               # writes a starter rai-policy.yml
 # edit paths, categories and thresholds to match your repo
 rai-policy check --base origin/main
@@ -83,7 +83,7 @@ jobs:
         with:
           python-version: "3.12"
       - id: rai
-        uses: kavitaj11/rai-policy-as-code@v0
+        uses: K11-Software-Solutions/rai-policy-as-code@v0
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -130,16 +130,16 @@ make demo
 
 ## Related K11 tools
 
-- [PR Risk Radar](https://github.com/kavitaj11/pr-risk-radar-ai): risk scoring for AI pull requests
-- [LLM Eval Drift Watcher](https://github.com/kavitaj11/llm-eval-drift-watcher): quality drift across releases
-- [MCP Trust Scanner](https://github.com/kavitaj11/mcp-trust-scanner): security scoring for MCP server configs
-- [Prompt Regression Studio](https://github.com/kavitaj11/prompt-regression-studio): replay prompt suites across models
+- [PR Risk Radar](https://github.com/K11-Software-Solutions/pr-risk-radar-ai): risk scoring for AI pull requests
+- [LLM Eval Drift Watcher](https://github.com/K11-Software-Solutions/llm-eval-drift-watcher): quality drift across releases
+- [MCP Trust Scanner](https://github.com/K11-Software-Solutions/mcp-trust-scanner): security scoring for MCP server configs
+- [Prompt Regression Studio](https://github.com/K11-Software-Solutions/prompt-regression-studio): replay prompt suites across models
 
-See all five working together on one AI app in the [AI Assurance Demo](https://github.com/kavitaj11/ai-assurance-demo).
+See all five working together on one AI app in the [AI Assurance Demo](https://github.com/K11-Software-Solutions/ai-assurance-demo).
 
 ## Support
 
-- Questions and bugs: [GitHub issues](https://github.com/kavitaj11/rai-policy-as-code/issues) · see [SUPPORT.md](SUPPORT.md)
+- Questions and bugs: [GitHub issues](https://github.com/K11-Software-Solutions/rai-policy-as-code/issues) · see [SUPPORT.md](SUPPORT.md)
 - Security reports: [SECURITY.md](SECURITY.md)
 - Commercial support and onboarding: K11 Software Solutions, [k11softwaresolutions.com](https://k11softwaresolutions.com)
 

@@ -14,7 +14,7 @@ RAI Policy-as-Code is a K11 Software Solutions product. We take security reports
 Please **do not open a public issue** for security problems.
 
 Report privately through GitHub: **Security → Report a vulnerability** on
-[rai-policy-as-code](https://github.com/kavitaj11/rai-policy-as-code/security/advisories/new), or email **k11softwaresolutions@gmail.com** with "SECURITY: RAI Policy-as-Code" in the subject.
+[rai-policy-as-code](https://github.com/K11-Software-Solutions/rai-policy-as-code/security/advisories/new), or email **k11softwaresolutions@gmail.com** with "SECURITY: RAI Policy-as-Code" in the subject.
 
 Include the version or tag, what you found, how to reproduce it, and the impact you expect.
 

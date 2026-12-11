@@ -45,7 +45,7 @@ JSON **evidence record** you can keep for audits.
 Requires Python 3.10 or newer.
 
 ```bash
-pip install git+https://github.com/kavitaj11/rai-policy-as-code
+pip install git+https://github.com/K11-Software-Solutions/rai-policy-as-code
 rai-policy --version
 ```
 
@@ -344,7 +344,7 @@ jobs:
         with:
           python-version: "3.12"
       - id: rai
-        uses: kavitaj11/rai-policy-as-code@v0
+        uses: K11-Software-Solutions/rai-policy-as-code@v0
       - uses: actions/upload-artifact@v4
         if: always()
         with:
