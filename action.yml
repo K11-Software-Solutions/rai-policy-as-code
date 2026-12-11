@@ -1,6 +1,6 @@
 name: RAI Policy-as-Code
 
-description: Run Responsible AI controls (safety test coverage, model cards, approvals, fairness limits, approved models) and block merges that break policy.
+description: "Enforce Responsible AI policy in CI: safety test coverage, model cards, approvals, fairness limits and approved models."
 
 author: K11 Software Solutions
 
